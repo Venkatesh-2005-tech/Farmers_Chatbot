@@ -1,0 +1,11 @@
+# Environment variables
+.env
+
+# Node modules
+node_modules/
+
+*.log
+# create .gitignore if missing and append the key filename
+'chatbot-sa-key.json' | Out-File -FilePath .gitignore -Encoding utf8 -Append
+
+farmer-chatbot-477415-c5525c3ecea6.json
